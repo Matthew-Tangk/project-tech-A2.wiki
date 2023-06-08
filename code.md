@@ -12,3 +12,5 @@
 ### Code
 
 ### Commit messages
+* In het Nederlands
+* Neerzetten wat je hebt aangepast / gedaan
