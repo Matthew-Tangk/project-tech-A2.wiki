@@ -1,10 +1,38 @@
-# Process Week 1
+# Julia
 
-### Julia
+### Week 1
+tekst
 
-### Rachid
+### Week 2
+tekst
 
-### Matthew
+<br>
 
-### Jeannet
+# Rachid
+
+### Week 1
+tekst
+
+### Week 2
+tekst
+
+<br>
+
+# Matthew
+
+### Week 1
+tekst
+
+### Week 2
+tekst
+
+<br>
+
+# Jeannet
+
+### Week 1
+tekst
+
+### Week 2
+tekst
 
