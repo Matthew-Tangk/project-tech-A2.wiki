@@ -1,0 +1,9 @@
+Het optimaliseren van de applicatie
+
+Wat kunnen wij doen?
+* De applicatie bevat veel afbeeldingen, bijvoorbeeld bij het uitkiezen van de favoriete artiesten en de profielfoto van de gebruiker zelf. Deze kunnen verkleind worden om de laadsnelheid van de pagina's te behouden.
+
+* De afbeeldingen van de artiesten en genres zullen voor langere tijd hetzelfde blijven en kunnen dus in de cache opgeslagen worden van de browser.
+
+* Uglify'en van de code door alle spaties en tabs weg te halen en daardoor js te comprimeren
+
