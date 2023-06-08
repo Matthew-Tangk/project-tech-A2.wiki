@@ -7,3 +7,5 @@ Wat kunnen wij doen?
 
 * Uglify'en van de code door alle spaties en tabs weg te halen en daardoor js te comprimeren
 
+* Lazy loading als alle evenement op 1 pagina geladen worden, niet alle evenementen hoeven geladen te worden als de gebruiker alleen de bovenste helft van de pagina bekijkt.
+
