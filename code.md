@@ -1,11 +1,14 @@
-# Code Standards - AANVULLEN
+# Code Standards
 
-ES6
+### Branches
+* We hebben branches gemaakt per feature. 
+* Per feature staat de naam van het team lid die daar verantwoordelijk voor is.
+* Hier pushen wij onze code eerst naar toe voordat het naar de main gaat.
+* De pull request moet eerst door iedereen goedgekeurd worden voordat het samengevoegd wordt en naar de main gaat.
 
-Code
 
-Commit messages
+### ES6
 
-Branches set-up:
+### Code
 
-npm packages
+### Commit messages
