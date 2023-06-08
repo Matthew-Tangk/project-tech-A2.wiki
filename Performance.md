@@ -15,3 +15,18 @@ npm install --save tinify
 
 * PageSpeed Insights --> website waar je de prestaties van je website kan checken en tips kan krijgen om de performance te verbeteren. Aan het einde van het project de website online zetten en die hier doorheen halen
 
+## Build tools
+Dit is een niet verplicht onderdeel om toe te passen maar kan de applicatie wel verrijken.
+
+### Bundler
+css of js bundler -- alle css bestanden worden in 1 bestand gebundeld en dan hoeft er maar 1 aanvraag naar de server te gaan om 1 bestand binnen te halen in plaats van alle losse bestanden. 
+
+```
+npm install --save-dev parcel
+```
+
+### Task runner (gulp, grunt)
+Definieert de taken en zelf de volgorde of momenten bepalen wanneer de taken uitgevoerd worden. 
+
+
+
