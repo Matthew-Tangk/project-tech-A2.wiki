@@ -29,4 +29,7 @@ npm install --save-dev parcel
 Definieert de taken en zelf de volgorde of momenten bepalen wanneer de taken uitgevoerd worden. 
 
 
+### Caching
+Caching instellen op pagina en alle afbeelding sneller te laden bij eerstvolgende bezoek website. 
+
 
