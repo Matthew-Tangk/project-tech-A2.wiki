@@ -13,3 +13,5 @@ npm install --save tinify
 
 * Lazy loading als alle evenement op 1 pagina geladen worden, niet alle evenementen hoeven geladen te worden als de gebruiker alleen de bovenste helft van de pagina bekijkt.
 
+* PageSpeed Insights --> website waar je de prestaties van je website kan checken en tips kan krijgen om de performance te verbeteren. Aan het einde van het project de website online zetten en die hier doorheen halen
+
