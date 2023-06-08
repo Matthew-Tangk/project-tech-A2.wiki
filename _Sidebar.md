@@ -19,6 +19,7 @@
 * [API's research](./api)
 * [Client-side Component](./component)
 * [Compression Formats](./compression)
+* [Performance](./performance)
 
 ## Meta 
 * [Feedback](./feedback)
