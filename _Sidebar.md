@@ -1,8 +1,6 @@
-## Concept
-* [Ideas & Concept](./concept)
-* [Target Audience](./audience)
-* [Job Stories](./story)
-* [Requirements](./requirements)
+## Team Rules
+* [Code standards](./code)
+* [Concept & roles](./concept)
 * [Design & Styling](./design)
 * [Interface](./interface)
 
