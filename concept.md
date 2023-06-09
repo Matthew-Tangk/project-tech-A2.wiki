@@ -24,6 +24,7 @@ De hierarchie van de applicatie geeft de verschillende pagina's en sub-pagina's 
 ![Untitled - Hierarchie](https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/c5ee7dc1-347c-4de1-933e-31137575dc3f)
 
 Uit de hierarchie kunnen de volgende routes worden opgesteld, die eventueel door de teamleden in controllers en routes gebruikt kunnen worden om merge conflicts te voorkomen:
+
 ![image](https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/89642f7b-f0ac-4f92-8c81-9f212d63e3e9)
 
 
