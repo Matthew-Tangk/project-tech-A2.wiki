@@ -28,6 +28,8 @@ Er is gekozen om de regels die Jeannet in haar code heeft gehanteerd, verder te 
 * Alles wat de applicatie "required" staat netjes bovenaan in de "index.js"
 * Alle "dead-code" wordt verwijderd
 * get en post request staan gesorteerd en staan in volgorde van de hiërarchische structuur van de webapplicatie.
+* Als formatter wordt "Prettier" gebruikt
+* Als Templating engine wordt "ejs" gebruikt
 
 ## Commit messages
 * In het Nederlands
