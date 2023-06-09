@@ -25,6 +25,7 @@ In het project worden ES6 regels gehanteerd. Dit houdt de volgende schrijfregels
 Er is gekozen om de regels die Jeannet in haar code heeft gehanteerd, verder te gebruiken en eventueel aan te vullen. De volgende regels zijn van toepassing om een consistente coderingsstijl te behouden in het gehele project:
 * Gebruik ";" om js regels af te sluiten
 * Gebruik van camelCase om var, let en andere te definiëren
+* Definities zijn in het engels en komen overeen met de waarde of functie van het object of beschrijven deze
 * Alles wat de applicatie "required" staat netjes bovenaan in de "index.js"
 * Alle "dead-code" wordt verwijderd
 * get en post request staan gesorteerd en staan in volgorde van de hiërarchische structuur van de webapplicatie.
