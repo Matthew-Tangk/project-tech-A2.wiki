@@ -8,6 +8,7 @@ In de eerste week is er binnen het team geprobeerd om duidelijke afspraken te ma
 * De HTML en CSS van mijn pagina "add-artists" opgezet
 * De controller en routes van mijn pagina opgezet
 * Begonnen met de data van de artiesten, genres en evenementen in de database te plaatsen
+* De XD-designs omzetten naar flows en hierarchie en deze met aanvullende content op de wiki gezet
 
 **Doelen voor week 2:**
 * De data uit de database gebruiken om als dynamische data te tonen
