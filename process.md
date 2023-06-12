@@ -4,7 +4,7 @@
 In de eerste week is er binnen het team geprobeerd om duidelijke afspraken te maken over de coderingsstijl, wie wat doet, hoe we branches gaan gebruiken, etc. Het was een beetje een week om alles op te starten rond het project. 
 
 **De volgende taken heb ik uitgevoerd:**
-* Het herstructureren van de mappenstructuur van Jeanets basiscode om het overzicht te behouden in dit grotere project
+* Het herstructureren van de mappenstructuur van Jeannets basiscode om het overzicht te behouden in dit grotere project
 * De HTML en CSS van mijn pagina "add-artists" opgezet
 * De controller en routes van mijn pagina opgezet
 * Begonnen met de data van de artiesten, genres en evenementen in de database te plaatsen
@@ -44,8 +44,22 @@ tekst
 # Jeannet
 
 ### Week 1
-tekst
+In de eerste week hebben we de rollen verdeelt en zijn we begonnen aan de HTML & CSS van onze feature.
+Daarnaast hebben we afspraken gemaakt en gezegd waar iedereen verantwoordelijk voor is.
+
+**Wat ik heb gedaan deze week**
+* Mijn feature uitgewerkt in Adobe XD
+* Stylesheet gemaakt
+* Begonnen om mijn Feature in HTML & CSS te zetten
+* Wiki aangepast en Ge-update
+
+**Doelen voor week 2**
+* Feature volledig in HtML, CSS en JavaSCript zetten
+* Start maken aan de back-end
+* Wiki aanvullen waar nodig is
+* Profiel data kunnen aanpassen in mijn Feature
 
 ### Week 2
 tekst
+
 
