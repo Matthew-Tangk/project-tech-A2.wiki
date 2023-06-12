@@ -55,7 +55,7 @@ Daarnaast hebben we afspraken gemaakt en gezegd waar iedereen verantwoordelijk v
 
 **Doelen voor week 2**
 * Feature volledig in HtML, CSS en JavaSCript zetten
-* Start maken aan de back-end
+* Beginnen aan mijn deel van de Database
 * Wiki aanvullen waar nodig is
 * Profiel data kunnen aanpassen in mijn Feature
 
