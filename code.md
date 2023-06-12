@@ -31,6 +31,7 @@ Er is gekozen om de regels die Jeannet in haar code heeft gehanteerd, verder te 
 * get en post request staan gesorteerd en staan in volgorde van de hiërarchische structuur van de webapplicatie.
 * Als formatter wordt "Prettier" gebruikt
 * Als Templating engine wordt "ejs" gebruikt
+* Er is 1 algemene stylesheet met de defintie van kleuren, vormen, lettergroottes etc. Voor verdere styling specifiek voor 1 pagina wordt er een aparte stylesheet gemaakt
 
 ## Commit messages
 * In het Nederlands
