@@ -1,23 +1,44 @@
-# Concept - AANVULLEN
-Ben je opzoek naar mensen waarmee je naar een concert kan die een geweldige muziek smaak hebben. Dan is concert buddies helemaal iets voor jou. Met deze applicatie kan je mensen vinden die naar de zelfde artiesten en bands luisteren zoals jij.
+# Concept
 
-De feature van het inschrijfformulier wordt in dit project uitgebreid tot een volledige applicatie. De volgende features worden aan het concept toegevoegd:
+Met ons concept kunnen concert liefhebbers elkaar vinden om samen naar een concert te gaan. 
+Alleen naar een concert gaan is leuk maar het is leuker als je van de avond kan genieten met meerdere mensen met dezelfde muziek smaak.
+Wat de concert liefhebbers hier kunnen doen is het volgende:
+
+* Een profiel aanmaken (Jeannet)
+* Concerten toe voegen waar ze heen gaan of heen willen.
+* Invites sturen naar andere concert liefhebbers om samen naar een concert te gaan.
+* Invites krijgen van andere concert liefhebbers.
+* Overzicht van de evenementen waar ze heen gaan.
+
+
+
+De volgende features worden zijn onderdeel van het concept:
+* Registratie formulier waarvan de data op de profiel pagina wordt weergeven. (Jeannet)
 * Kalender waarop gebruikers een datum kunnen uitkiezen om naar een concert te gaan (Rachid)
 * Een formulier waarop gebruikers hun favoriete artiesten kunnen toevoegen aan hun profiel (Julia)
 * Een overzichts- en detailpagina waarop aankomende concerten bekeken kunnen worden (Matthew)
 * Edit profieldata van jou als gebruiker (Jeannet)
+
+<br>
 
 ## Styling
 De applicatie wordt nu helemaal compleet gemaakt en daarbij hoort natuurlijk een geupgrade styling! Met het team zijn wij aan de slag gegaan om een styling te creëren die de ultieme concert/ festival uitstraling heeft om gebruikers alvast klaar te stomen voor hun geweldige avond uit! 
 
 Om deze redenen zijn we voor een dark-mode app gegaan met donkerblauwe en donkerrode accentkleuren. Om de happy vibes uit te drukken, wordt er gebruik gemaakt van zachte vormen. Dit komt terug in de vormentaal door de afgeronde hoeken die gebruikt worden in imageborders, buttons en zelfs het lettertype.
 
-<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/396df967-432d-419b-8f53-37d4740120ca" alt="stylesheet" width="75%">
+<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/19c0a142-622e-4d89-8c04-d0968facb57f" alt="stylesheet" width="75%">
 
+<br>
 
 ## Flow
 De flow van de applicatie geeft een volledig beeld van de werking van de app en wat er allemaal uitgewerkt moet worden. Eerst zijn de schermen in XD ontworpen, waardoor de flow met behulp van deze schermen tot stand is gekomen.
+
+XD - Prototype <br>
+https://xd.adobe.com/view/3cab5aaa-59db-41bc-a44c-c9efbd2e83a4-69f8/
+
 ![Untitled - Flow](https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/ced6792e-2c4d-4684-8b1f-79f92b78692a)
+
+<br>
 
 ## Hierarchie
 De hierarchie van de applicatie geeft de verschillende pagina's en sub-pagina's weer
