@@ -6,7 +6,6 @@
 
 ## Configuration
 * [Version Control](./git)
-* [Local Dev Environment](./local)
 * [Linters and Standards](./linters)
 
 ## Server-side
