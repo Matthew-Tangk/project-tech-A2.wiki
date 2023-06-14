@@ -2,7 +2,6 @@
 * [Code standards](./code)
 * [Concept & roles](./concept)
 * [Design & Styling](./design)
-* [Interface](./interface)
 
 ## Configuration
 * [Version Control](./git)
