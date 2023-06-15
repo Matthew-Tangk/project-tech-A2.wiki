@@ -73,6 +73,8 @@ Autoprefixer CSS online. (z.d.). https://autoprefixer.github.io/
 Disabling Chrome Autofill. (z.d.). Stack Overflow. https://stackoverflow.com/questions/15738259/disabling-chrome-autofill
 37. No javascript <br>
 The Noscript element - HTML: HyperText Markup Language | MDN</i>. (2023, 13 april). <span>https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript</span>
+38. Multer
+npm: multer. (z.d.). npm. https://www.npmjs.com/package/multer
 
 <br>
 
