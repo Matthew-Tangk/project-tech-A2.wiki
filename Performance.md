@@ -3,10 +3,6 @@ Het optimaliseren van de applicatie
 Wat kunnen wij doen?
 * De applicatie bevat veel afbeeldingen, bijvoorbeeld bij het uitkiezen van de favoriete artiesten en de profielfoto van de gebruiker zelf. Deze kunnen verkleind worden om de laadsnelheid van de pagina's te behouden. Afbeeldingen kunnen verkleind worden met behulp van API tiny 
 
-```
-npm install --save tinify
-```
-
 * De afbeeldingen van de artiesten en genres zullen voor langere tijd hetzelfde blijven en kunnen dus in de cache opgeslagen worden van de browser.
 
 * Uglify'en van de code door alle spaties en tabs weg te halen en daardoor js te comprimeren
@@ -31,5 +27,51 @@ Definieert de taken en zelf de volgorde of momenten bepalen wanneer de taken uit
 
 ### Caching
 Caching instellen op pagina en alle afbeelding sneller te laden bij eerstvolgende bezoek website. 
+
+
+## TinyPNG toepassing (Julia)
+De vele afbeeldingen binnen de webapplicatie zorgen dat de performance verminderd wordt. Dit kan verbeterd worden door de afbeeldingen te verkleinen. Dit kunnen we allemaal handmatig doen, maar een API die dit voor ons doet, zou ideaal zijn. Daarom is er voor gekozen op de TinyPNG API toe te passen.
+
+### Installatie
+Eerst wordt de tinyPNG package toegevoegd aan onze applicatie
+
+```
+npm install --save tinify
+```
+
+Vervolgens wordt er een API key aangevraagd op de website van TinyPNG zelf via de volgende link:[https://tinypng.com/developers](https://tinypng.com/developers)
+
+Vervolgens wordt de volgende code toegevoegd aan het controllerbestand van de bijhorende pagina om tinyfy te activeren
+
+```javascript
+const tinify = require("tinify");
+tinify.key = "MY_API_KEY";
+```
+Vergeet niet de API key in de .env file te zetten, zodat die niet naar github geupload wordt
+
+Vervolgens wordt er een test uitgevoerd door 1 bestand te verkleinen
+
+```Javascript
+tinify.fromFile("assets/static/img/artists/arcticmonkeys.jpg").toFile("assets/static/img/artists/optimized/arcticoptimized.png");
+```
+
+Door de server na deze wijzigingen opnieuw te starten (of als dit al automatisch gebeurt met npx nodemon index.js), wordt de afbeelding van Arctic Monkeys geoptimalisseerd en in een ander mapje geplaatst.
+
+<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/d3b9731e-7145-46d8-b41e-1ec994288e19" width="25%">
+
+Om te controleren of het bestand écht verkleind is, wordt de bestandsgrootte lokaal gecheckt. Open het project mapje op je computer en vindt de twee afbeeldingen en lees de eigenschappen uit
+
+<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/798ca49d-63f5-4ad5-9bff-f1cf6b9806b5" width="25%">
+<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118166691/c124be65-dd3d-4069-b2b4-d9014d07172a" width="25%">
+
+Zoals te zien is in de screenshots is het bestand voor de tinyfy 35.8kb en na de tinyfy 32.8kb. Het is gelukt!
+
+### Gebruik tinyfy voor meerdere files in 1 keer
+
+
+
+
+
+
 
 
