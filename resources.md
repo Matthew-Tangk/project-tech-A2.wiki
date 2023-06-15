@@ -75,6 +75,8 @@ Disabling Chrome Autofill. (z.d.). Stack Overflow. https://stackoverflow.com/que
 The Noscript element - HTML: HyperText Markup Language | MDN</i>. (2023, 13 april). <span>https://developer.mozilla.org/en-US/docs/Web/HTML/Element/noscript</span>
 38. Multer <br>
 npm: multer. (z.d.). npm. https://www.npmjs.com/package/multer
+39. Title ejs inladen <br>
+How can I set different  values for each template in ejs?</i> (z.d.-b). Stack Overflow. <span>https://stackoverflow.com/questions/31148841/how-can-i-set-different-title-values-for-each-template-in-ejs</span>
 
 <br>
 
