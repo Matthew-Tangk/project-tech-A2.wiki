@@ -9,7 +9,7 @@ De applicatie wordt nu helemaal compleet gemaakt en daarbij hoort natuurlijk een
 
 Om deze redenen zijn we voor een dark-mode app gegaan met donkerblauwe en donkerrode accentkleuren. Om de happy vibes uit te drukken, wordt er gebruik gemaakt van zachte vormen. Dit komt terug in de vormentaal door de afgeronde hoeken die gebruikt worden in imageborders, buttons en zelfs het lettertype.
 
-<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/19c0a142-622e-4d89-8c04-d0968facb57f" alt="stylesheet" width="75%">
+<img src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/19c0a142-622e-4d89-8c04-d0968facb57f" alt="stylesheet">
 
 <br>
 
