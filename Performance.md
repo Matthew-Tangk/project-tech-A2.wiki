@@ -67,7 +67,35 @@ Om te controleren of het bestand écht verkleind is, wordt de bestandsgrootte lo
 Zoals te zien is in de screenshots is het bestand voor de tinyfy 35.8kb en na de tinyfy 32.8kb. Het is gelukt!
 
 ### Gebruik tinyfy voor meerdere files in 1 keer
+Om alle afbeeldingen in 1 keer te verkleinen, moeten deze eerst allemaal opgeslagen worden in een array, zodat er vervolgens "for each" de verkleining uitgevoerd kan worden.
 
+```js
+// TINIFY alle afbeeldingen in 1 keer
+
+// Require fs(filesystem) module, dit maakt het mogelijk om toegang te krijgen tot het file systeem en deze te manipuleren
+const fs = require('fs');
+
+// Definieer het pad waar de afbeeldingen staan
+const artistImgPath = "assets/static/img/artists";
+
+// Use a filter to filter only the images out (only necessary if the directory contains other type of files too)
+let filesArray = fs.readdir(artistImgPath, (err, files) => {
+  if(err) {
+    console.log('Error reading folder', err);
+    return;
+  }
+
+  const artistImagesFiles = files.filter(file => {
+    const extension = file.split('.').pop().toLowerCase();
+    return ['jpg', 'png'].includes(extension);
+  })
+
+   // Use tinify for each image path and save them to the optimized directory
+  artistImagesFiles.forEach(file => { 
+    tinify.fromFile("assets/static/img/artists/" + file).toFile("assets/static/img/artists/optimized/" + file);
+  });
+  })
+```
 
 
 
