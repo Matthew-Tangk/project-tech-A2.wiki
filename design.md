@@ -1,6 +1,8 @@
 ## Moodboard - Look & feel
-Om een beetje een indruk te krijgen van hoe andere designers en apps een profiel aanmaken ben ik gaan kijken naar voorbeelden om die ,ee te kunnen nemen naar mijn wireframes. <br><br>
-![Moodboard - profiel aanmaken](https://user-images.githubusercontent.com/118215949/236683163-8df28881-de12-40d7-9a41-e3933bcc8a16.jpg)
+Om al onze features te combineren hebben we ervoor gekozen om een nieuwe style te gebruiken. Hiervoor hebben wij een moodboard gemaakt van de look & feel die we onze matching app willen geven. Vanuit deze inspiratie hebben wij een stylesheet gemaakt en die verwerkt in onze gehele matching app: 
+<br><br>
+![Moodboard - Look   feel](https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/439d4f79-bf18-4770-af9d-8836f200ee79)
+
 
 <br>
 
