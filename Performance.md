@@ -97,9 +97,28 @@ let filesArray = fs.readdir(artistImgPath, (err, files) => {
   })
 ```
 
+<br>
 
+## Multer sharp image resizer (Jeannet)
+Ik heb gekeken of er iets is om de afbeeldingen te kunnen verkleinen met het gebruik van Multer.
+En dat is door middel van [Sharp](https://sharp.pixelplumbing.com) te gebruiken.
 
+Je installeert het door de command:
 
+```js
+npm install sharp
+```
+
+Verder zou je het via zo'n soort manier in je server.js/index.js kunnen toevoegen:
+```js
+try {
+    // Verklein de afbeelding met Sharp
+    await sharp(req.file.path)
+      .resize(800) // Pas het formaat aan naar 800 pixels breed (pas naar wens aan)
+      .toFile(`uploads/${req.file.filename}-resized.jpg`);
+```
+
+Ik had [dit artikel van codemzy](https://www.codemzy.com/blog/sharp-with-multer-reduce-image-sizes) gelezen over multer en sharp en proberen uit te vogelen hoe alles werkt. Alleen back-end is niet mijn sterkte kant en ik vind het best lastig dus ik kreeg het niet voor elkaar om het werkend te krijgen. Dat komt omdat ik mijn formulier in verschillende delen heb opgesplitst waardoor het lastig wordt om Sharp te kunnen implementeren. De data wordt pas bij het laatste formulier verstuurd naar de database en om in een korte tijd erachter te komen hoe ik dat wel voor elkaar krijg met Sharp gaat mij helaas niet lukken. Als ik meer tijd en verstand ervan had wou ik het zeker implementeren maar helaas is dat momenteel niet het geval. In de les had ik Ivo nog om raad gevraagd maar die zij dat het best snel al ingewikkeld kan worden en dat hij niet uit zijn hoofd een andere goede compressor kan aanraden.
 
 
 
