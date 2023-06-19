@@ -60,6 +60,30 @@ Daarnaast hebben we afspraken gemaakt en gezegd waar iedereen verantwoordelijk v
 * Profiel data kunnen aanpassen in mijn Feature
 
 ### Week 2
-tekst
+Deze week heb ik puur aan mijn eigen Feature gezeten om zo ver mogelijk te komen.
+
+**Wat ik heb gedaan deze week**
+* Feature volledig in HtML, CSS en JavaSCript gezet
+* Grootste deel van de Database is af
+* Wiki een beetje aangevuld
+* Multer gebruikt om de profiel foto op te slaan
+* Genre data uit de database inladen en laten zien 
+* Algemene header gemaakt
+
+**Doelen voor week 3**
+* Mijn Wiki deel volledig aanvullen
+* Kijken of we de css bestanden kunnen samenvoegen
+* Onderzoeken of Multer afbeeldingen kan verkleinen
+* Geselecteerde genre data naar de db sturen en laten zien
+
+
+### Week 3
+De laatste week heb ik nog de puntjes op de i gezet.
+
+**Wat ik heb gedaan deze week**
+* Samen met Julia de Favorite artists data op de profiel pagina zetten
+* Wiki aangevuld en aangepast
+* 
+
 
 
