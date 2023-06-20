@@ -13,7 +13,9 @@ Neem gerust een kijkje
 * Event-details: Bekijk van alle events meer informatie op de detailpagina's en nodig andere gebruikers uit
 * Invites: Ontvang meldingen van nieuwe invites en accepteer als je wilt gaan (of negeer invites van viezeriken)
 
+<br>
 
-![Concert buddies banner](https://github.com/Serenoiia/projectTech/assets/118215949/59f88c23-e3b2-47fb-b390-17c4415fd5bd)
+![Concert buddies banner](https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/32d90eae-382c-4dcf-bcd0-7c0c3db4d2ea)
+
 
 
