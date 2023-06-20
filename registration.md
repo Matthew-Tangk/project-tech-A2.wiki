@@ -3,10 +3,9 @@ Mijn Feature van het team gedeelte is het registratie process van het aanmaken v
 
 Omdat We ervoor hebben gekozen om verder te gegaan op mijn individuele feature heb ik meer tijd heb gehad om de feedback te verwerken en toe te passen op het team gedeelte.
 
-Daarnaast ben ik ook verantwoordelijk voor de header. 
+![Team feature- jw](https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/b3c6f687-4b5a-42cc-9688-b8446f684ac9)
 
-
-_**Screenshots van mijn feature**_
+![Team feature part 2- jw](https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/ee96f49c-e882-4348-98b7-56b31bd0f1fc)
 
 <br>
 
