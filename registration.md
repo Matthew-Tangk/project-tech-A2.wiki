@@ -11,20 +11,15 @@ _**Screenshots van mijn feature**_
 <br>
 
 ## Werking van mijn feature
-Waar mijn feature voor zorgt is dat de data die wordt ingevuld tijdens het registratie process getoond wordt op de profiel pagina en in de database wordt opgeslagen. Veel van de code die ik heb gebruikt in mijn individuele gedeelte heb ik over kunnen nemen. Qua back-een heb ik de meeste aanpassingen gemaakt. Daarnaast heb ik nieuwe pagina's toe gevoegd en een aantal herontwerpen. Hieronder leg ik in het kort uit wat ik heb gedaan:
-
-<br>
+Waar mijn feature voor zorgt is dat de data die wordt ingevuld tijdens het registratie process getoond wordt op de profiel pagina en in de database wordt opgeslagen. Veel van de code die ik heb gebruikt in mijn individuele gedeelte heb ik over kunnen nemen. Qua back-een heb ik de meeste aanpassingen gemaakt. Daarnaast heb ik nieuwe pagina's toe gevoegd en een aantal herontwerpen. Hieronder leg ik uit wat ik heb gedaan maar voornamelijk wat er nieuw of verandert is:
 
 ### Ingevulde data uploaden naar de database
-Ik heb een homepagina toe gevoegd aan het gehele registratie process.
+Net zoals bij mijn individuele feature doorloop je meerdere stappen om de data optie kunnen slaan in de data base. Alleen heb ik hier een home pagina an toe gevoegd en de select artists pagina verandert naar een select genres pagina. Daarnaast wordt er meer data opgeslagen op de database dan bij mijn individuele deel.
 
-* Verschillende stappen
-* Preview van de img
-Tijdens mijn individuele deel zag je de ingevulde data in de link balk en nu heb ik ervoor gezorgd dat at niet meer zichtbaar is.
+<img width="75%" alt="Schermafbeelding 2023-06-20 om 20 32 57" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/20c1c2f1-9329-4382-90bf-1e73b4471d4e">
 
 
-
-<br>
+<br><br>
 
 ## Image uploader
 Als je een profiel foto upload wordt die nu opgeslagen door middel van Multer. Dit zorgt ervoor dat de afbeelding via een andere naam wordt opgeslagen in de data base en een toegewezen mapje. Bij mijn individuele deel ha dik dit iet toegepast maar nu heb ik de tijd gehad om het werkend te maken.
@@ -114,7 +109,7 @@ Voor het Back-end gedeelte had ik bij mijn individuele feature de Artist data in
 ```
 
 **EJS**
-```css
+```html
 <ul>
    <% genres.forEach(genres => { %>
       <li>
@@ -127,19 +122,74 @@ Voor het Back-end gedeelte had ik bij mijn individuele feature de Artist data in
 </ul>
 ```
 
+**Genre lijst in MongoDB** <br>
+
+<img width="75%" alt="Schermafbeelding 2023-06-20 om 20 14 47" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/6396d172-3bdf-4ca9-ba26-9f6427b201a4">
+
+
+<br><br>
+
+## Laden van user data
+De Styling van de profiel pagina is helemaal aangepast. Er is een header toegevoegd, de geselecteerde genres komen naar voren en je kan nu ook je favoriete artiesten selecteren. 
+
+### Favorite artist - Samen met Julia
+Om de geselecteerde artist te laten zien op de profiel pagina heb ik samen met Julia gezeten. Hier hebben wij het voor elkaar gekregen om de geselecteerde artiesten te laten zien op het profiel gedeelte. Julia heeft voornamelijk het back-end gedeelte hiervan gemaakt en ik ben bezig geweest ben de front-end hiervan. 
+
+```html
+<section>
+      <p> My artists</p>
+      <% if(favoriteArtists == null) { %>
+        <section id="emptyState">
+          <p>Complete your profile</p>
+          <a href="/profile/add-artists">Add artists</a>
+        </section>
+
+      <% } else { %>
+        <section id="favArtists">
+          <ul>
+            <% additionFavoriteArtistsData.forEach(artist => { %>
+              <li>
+                <img src="<%= artist.path %>" alt="<%= artist.name %>">
+                <%= artist.name %>
+              </li>
+            <% }) %>
+          </ul>
+
+          <a href="/profile/add-artists">Edit artists</a>
+        </section>
+      <% } %>
+```
+
+### Back-end 
+Wat ik hier aan toe heb gevoegd is dat je nu de recentste gebruiker te zien krijgt inplaats van de eerste die in de database staat. Julia heeft ook voor elkaar gekregen dat de geboorte datum omzet wordt naar de leeftijd. Voor de rest is de werking het zelfde als bij mijn Individuele gedeelte. 
+
+```js
+ const profileDataCollection = client.db(dbName).collection(collectionName);
+ const userData = await profileDataCollection.findOne({}, { sort: { _id: -1 } });
+```
 
 <br>
 
-### Laden van user data
-* data base laten zien
-* index.js code
-* EJS code om ze in te laden
-* Zeggen dat die de recentste data pakt
-* Artist gedeelte samen met Julia gefixt
+## Header
+Als laatst heb ik nog een algemene header toegevoegd. Dit heb ik gedaan door met EJS de titel te erin te zetten zodat niet op elke pagina handmatig de titel verandert hoeft te worden. In het index.js bestand staat aangeven wat de titel van de pagina is.
 
-Om de geselecteerde artist te laten zien op de profiel pagina heb ik samen met Julia gezeten. Hier hebben wij het voor elkaar gekregen om de geselecteerde artiesten te laten zien op het profiel gedeelte. Julia heeft voornamelijk het back-end gedeelte hiervan gemaakt en ik ben bezig geweest ben de front-end hiervan.
+**Titel voorbeeld in index.js**
+```js
+app.get("/upcoming-events", (req, res) => {
+  res.render("upcoming-events.ejs", { title: "Upcoming events" });
+});
+````
 
-<br>
-
-### Algemene header
-* EJS code laten zien
+**EJS**
+```html
+<header>
+  <ul>
+    <li>
+      <a href="/profile">
+        <img src="/static/profile.svg" alt="profile icon" />
+      </a>
+    </li>
+    <li><h1><%= title %></h1></li>
+  </ul>
+</header>
+````
