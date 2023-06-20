@@ -120,5 +120,10 @@ try {
 
 Ik had [dit artikel van codemzy](https://www.codemzy.com/blog/sharp-with-multer-reduce-image-sizes) gelezen over multer en sharp en proberen uit te vogelen hoe alles werkt. Alleen back-end is niet mijn sterkte kant en ik vind het best lastig dus ik kreeg het niet voor elkaar om het werkend te krijgen. Dat komt omdat ik mijn formulier in verschillende delen heb opgesplitst waardoor het lastig wordt om Sharp te kunnen implementeren. De data wordt pas bij het laatste formulier verstuurd naar de database en om in een korte tijd erachter te komen hoe ik dat wel voor elkaar krijg met Sharp gaat mij helaas niet lukken. Als ik meer tijd en verstand ervan had wou ik het zeker implementeren maar helaas is dat momenteel niet het geval. In de les had ik Ivo nog om raad gevraagd maar die zij dat het best snel al ingewikkeld kan worden en dat hij niet uit zijn hoofd een andere goede compressor kan aanraden.
 
+<br>
+
+## Uglifycss (Jeannet)
+Om ervoor te zorgen dat onze css bestanden sneller in te laden 
+
 
 
