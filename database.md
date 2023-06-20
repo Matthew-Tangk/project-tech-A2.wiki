@@ -21,7 +21,7 @@ De collection events wordt gebruik om
 ## Collection genres
 _Registration feature_ <br>
 De collection genres wordt gebruik om
-* De genres in te leden op de select genres pagina
+* De genres in te laden op de select genres pagina
 * De iconen van de genres in te laden
 
 <br>
@@ -32,16 +32,10 @@ De collection invites wordt gebruik om
 
 <br>
 
-## Collection selectedGenres
-_Registration feature_ <br>
-De collection selectedGenres wordt gebruik om
-* De geselecteerde genres in te laden
-* De iconen van de geselecteerde genres in te laden
-
-<br>
 
 ## Collection user
 _Registration feature_ <br>
 De collection user wordt gebruik om
 * De data op te slaan die ingevuld wordt tijdens de registratie
-* De opgeslagen data te laden op de profiel pagina
+* Username, age, number, email, profile picture, bio, genres
+* De data die naar de database is gestuurd te laden op de profiel pagina
