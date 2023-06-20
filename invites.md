@@ -9,7 +9,7 @@ In het kort
 * Updaten van status van de invite bij accepteren en negeren
 
 ### Het updaten van de status code
-Er wordt verbinding gemaakt met de database en uit de collectie met invites worden er verschillende invites opgehaald. De invites worden opgehaal en gesorteerd in een array met statussen van new, waiting for aaceptation en pending. Vervolgens worden deze doorgestuurd naar de front-end view
+Er wordt verbinding gemaakt met de database en uit de collectie met invites worden er verschillende invites opgehaald. De invites worden opgehaald en gesorteerd in een array met statussen van new, waiting for aaceptation en pending. Vervolgens worden deze doorgestuurd naar de front-end view
 ```js
 exports.invites = async(req, res) => {
     try {
