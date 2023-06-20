@@ -28,6 +28,7 @@ Definieert de taken en zelf de volgorde of momenten bepalen wanneer de taken uit
 ### Caching
 Caching instellen op pagina en alle afbeelding sneller te laden bij eerstvolgende bezoek website. 
 
+<br>
 
 ## TinyPNG toepassing (Julia)
 De vele afbeeldingen binnen de webapplicatie zorgen dat de performance verminderd wordt. Dit kan verbeterd worden door de afbeeldingen te verkleinen. Dit kunnen we allemaal handmatig doen, maar een API die dit voor ons doet, zou ideaal zijn. Daarom is er voor gekozen op de TinyPNG API toe te passen.
@@ -99,6 +100,53 @@ let filesArray = fs.readdir(artistImgPath, (err, files) => {
 
 <br>
 
+## Uglifycss (Jeannet)
+Om ervoor te zorgen dat onze css bestanden verkleind worden en sneller ingeladen maken wij gebruik van de [UglifyCSS](https://www.npmjs.com/package/uglifycss?activeTab=readme) API. Het is bedoelt om onze CSS bestanden te verkleinen tijdens ons ontwikkel proces. Hierdoor worden de bestanden efficiënter geladen door de browsers. Wat het eigenlijk doet is een verkleinde versie van de CSS bestanden te genereren. Het onderdeel van de [API](https://github.com/fmarcia/uglifycss) die wij gebruiken is de "``processFiles( [ filename1, ... ], options )`` to process the concatenation of given files_"
+
+### Installatie
+Om het te installeren gebruik je:
+```
+npm install uglifycss
+```
+
+Verder zet je deze code in de index.js na alle `app.` onderdelen. Ook zet je de route neer van alle gebruikte CSS bestanden zodat die het kan verkleinen. Bij de maxLineLen geef je de maximale lengte aan van een regel van de CSS. Alle CSS komt dus achterelkaar te staan.
+
+```js
+// Uglifycss
+const inputFiles = ["assets/css/style.css", "assets/css/addartists.styles.css", "assets/css/invites.styles.css", "assets/css/my-events.css", "assets/css/registration.css", "assets/css/upcoming-events.css" ];
+const options = {
+  maxLineLen: 500,
+  expandVars: true
+};
+
+const output = uglifycss.processFiles(inputFiles, options);
+```
+
+### Hoe zie je dat het werkt
+Om te zien of het werkt kan je een console log maken en in je terminal zien dat de CSS files verkleind worden.
+```
+console.log(output);
+```
+
+Zoals je ziet staat hier de css allemaal naast elkaar en verwijdert het de onnodige witruimtse, comments en overbodige karakters.
+
+<img width="75%" alt="Schermafbeelding 2023-06-20 om 22 10 59" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/0c96af87-c0aa-4b9d-afbb-35dc40ea8bdd">
+
+<br><br>
+
+Als je bij je netwerk kijkt zie je ook dat de css sneller wordt ingeladen: <br>
+**Met UglyfyCSS - 3ms**
+
+<img width="75%" alt="Schermafbeelding 2023-06-20 om 22 15 43" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/80f15a13-5918-4a6e-a3ae-3249e4063094">
+
+<br><br>
+
+**Zonder UglyfyCSS - 21 & 12ms**
+
+<img width="75%" alt="Schermafbeelding 2023-06-20 om 22 16 11" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/118215949/07c06bdd-0ae6-4a24-84e5-7b21bf813d0e">
+
+<br><br>
+
 ## Multer sharp image resizer (Jeannet)
 Ik heb gekeken of er iets is om de afbeeldingen te kunnen verkleinen met het gebruik van Multer.
 En dat is door middel van [Sharp](https://sharp.pixelplumbing.com) te gebruiken.
@@ -119,11 +167,5 @@ try {
 ```
 
 Ik had [dit artikel van codemzy](https://www.codemzy.com/blog/sharp-with-multer-reduce-image-sizes) gelezen over multer en sharp en proberen uit te vogelen hoe alles werkt. Alleen back-end is niet mijn sterkte kant en ik vind het best lastig dus ik kreeg het niet voor elkaar om het werkend te krijgen. Dat komt omdat ik mijn formulier in verschillende delen heb opgesplitst waardoor het lastig wordt om Sharp te kunnen implementeren. De data wordt pas bij het laatste formulier verstuurd naar de database en om in een korte tijd erachter te komen hoe ik dat wel voor elkaar krijg met Sharp gaat mij helaas niet lukken. Als ik meer tijd en verstand ervan had wou ik het zeker implementeren maar helaas is dat momenteel niet het geval. In de les had ik Ivo nog om raad gevraagd maar die zij dat het best snel al ingewikkeld kan worden en dat hij niet uit zijn hoofd een andere goede compressor kan aanraden.
-
-<br>
-
-## Uglifycss (Jeannet)
-Om ervoor te zorgen dat onze css bestanden sneller in te laden 
-
 
 
