@@ -18,7 +18,7 @@
 * [Invites Julia](./invites)
 * [Upcoming events Rachid](./upcomingevents)
 * [My events Matthew](./myevents)
-* [Event details Matthew](./eventdetails)
+
 
 ## Meta 
 * [Resources](./resources)
