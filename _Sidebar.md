@@ -21,5 +21,4 @@
 * [Event details Matthew](./eventdetails)
 
 ## Meta 
-* [Process](./process)
 * [Resources](./resources)
