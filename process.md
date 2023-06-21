@@ -83,7 +83,10 @@ De laatste week heb ik nog de puntjes op de i gezet.
 **Wat ik heb gedaan deze week**
 * Samen met Julia de Favorite artists data op de profiel pagina zetten
 * Wiki aangevuld en aangepast
-* 
+* Al mijn code gecommitteerd en Met Julia onze code laten werken op de Main
+* UglifyCSS API geïntegreerd
+* Onderzoek gedaan naar Multer image resizer
+* Laatste puntjes op de i gezet van mijn code
 
 
 
