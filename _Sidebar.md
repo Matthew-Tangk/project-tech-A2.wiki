@@ -7,7 +7,6 @@
 * [Linters and Standards](./linters)
 
 ## Server-side
-* [Application structure](./structure)
 * [Database structure](./database)
 
 ## Client-side
