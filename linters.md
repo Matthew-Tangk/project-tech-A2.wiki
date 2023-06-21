@@ -1,4 +1,5 @@
 # Linter regels
+Er is gekozen om de regels die Jeannet in haar code heeft gehanteerd, verder te gebruiken en eventueel aan te vullen. De volgende regels zijn van toepassing om een consistente coderingsstijl te behouden in het gehele project:
 
 ### Algemeen
 * Alle "dead-code" wordt verwijderd
