@@ -4,7 +4,6 @@
 * [Design & Styling](./design)
 
 ## Configuration
-* [Version Control](./git)
 * [Linters and Standards](./linters)
 
 ## Server-side
