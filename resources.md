@@ -77,6 +77,12 @@ The Noscript element - HTML: HyperText Markup Language | MDN</i>. (2023, 13 apri
 npm: multer. (z.d.). npm. https://www.npmjs.com/package/multer
 39. Title ejs inladen <br>
 How can I set different  values for each template in ejs?</i> (z.d.-b). Stack Overflow. <span>https://stackoverflow.com/questions/31148841/how-can-i-set-different-title-values-for-each-template-in-ejs</span>
+40. UglifyCSS <br>
+npm: uglifycss. (n.d.). Npm. https://www.npmjs.com/package/uglifycss
+41. UglifyCSS Github <br>
+Fmarcia. (n.d.). GitHub - fmarcia/uglifycss: Port of YUI CSS Compressor from Java to NodeJS. GitHub. https://github.com/fmarcia/uglifycss
+42. Title in header zetten <br>
+How can I set different  values for each template in ejs?</i> (n.d.). Stack Overflow. <span>https://stackoverflow.com/questions/31148841/how-can-i-set-different-title-values-for-each-template-in-ejs</span>
 
 <br>
 
