@@ -17,7 +17,6 @@ De volgende features worden zijn onderdeel van het concept:
 * Kalender waarop gebruikers een datum kunnen uitkiezen om naar een concert te gaan (Rachid)
 * Een formulier waarop gebruikers hun favoriete artiesten kunnen toevoegen aan hun profiel (Julia)
 * Een overzichts- en detailpagina waarop aankomende concerten bekeken kunnen worden (Matthew)
-* Edit profieldata van jou als gebruiker (Jeannet)
 
 <br>
 
