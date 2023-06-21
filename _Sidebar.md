@@ -10,7 +10,6 @@
 * [Database structure](./database)
 
 ## Client-side
-* [Compression Formats](./compression)
 * [Performance](./performance)
 
 ## Feature
