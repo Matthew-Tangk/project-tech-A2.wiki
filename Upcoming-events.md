@@ -1,4 +1,3 @@
-
 # Komende concerten ontdekken 
 Om de komende concerten te ontdekken in onze concerten app, kunnen gebruikers naar de Upcoming events pagina navigeren. Bovenaan deze pagina wordt een slider weergegeven met de populairste concerten van de maand. Direct onder de slider bevindt zich een kalender waarmee gebruikers een specifieke datum kunnen selecteren. Op basis van de ingevoerde datum worden de concerten weergegeven die op die dag plaatsvinden. Als er geen concerten beschikbaar zijn voor de geselecteerde dag, wordt dit ook duidelijk aangegeven.
 
