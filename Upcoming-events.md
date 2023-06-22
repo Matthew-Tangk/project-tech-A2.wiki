@@ -7,7 +7,7 @@ Om de komende concerten te ontdekken in onze concerten app, kunnen gebruikers na
 ## Front-end
 Voor front-end heb ik 2 belangrijke tools gebruikt:
 
-**Flatpickr.js **
+**Flatpickr.js**
 Helaas kon ik mijn oorspronkelijke Calendar picker die ik voor A1 had gemaakt niet gebruiken voor dit project. Dit kwam doordat ik nu specifiek EJS moest gebruiken en React niet goed samenwerkt met EJS. Om de redenen heb ik gebruik gemaakt van Flatpickr.js. Een datepicker library, die gemakkelijk te integreren is en geen ondersteuning nodig heeft van een andere framework. 
 ### Progressive enhancement
 
