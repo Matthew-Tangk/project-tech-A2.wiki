@@ -78,7 +78,7 @@ In plaats van het gebruik van JavaScript, kun je met de Scroll-snap-type eigensc
         </section>`
 
 
-`/* Styling for the scroll container */
+/* Styling for the scroll container */
 .scroll-container {
   display: flex;
   scroll-snap-type: x mandatory;
@@ -99,7 +99,7 @@ In plaats van het gebruik van JavaScript, kun je met de Scroll-snap-type eigensc
   position: relative;
   top: 43.5%;
   left: 50%;
-}`
+}
 
 
 
