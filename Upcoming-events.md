@@ -194,6 +194,21 @@ In de volgende code zoekt de server naar een datum in de Database die is geselec
 
 
 
+### Caching
+
+Caching is belangrijk om de prestaties, schaalbaarheid en gebruikerservaring van een applicatie te verbeteren. Hier zijn enkele redenen waarom caching belangrijk is:
+
+Verbeterde prestaties: Caching zorgt ervoor dat veelgebruikte gegevens of berekeningen direct beschikbaar zijn, zonder dat daarvoor een verzoek naar de oorspronkelijke bron hoeft te worden gestuurd. Hierdoor kunnen de responstijden van de applicatie aanzienlijk worden verkort, waardoor gebruikers sneller resultaten ontvangen.
+
+Minder belasting van de server: Door veelgevraagde gegevens in de cache op te slaan, kan de server de verwerking van die gegevens verminderen. Dit resulteert in lagere belasting van de server en verbetert de algehele schaalbaarheid van de applicatie, omdat de server meer verzoeken kan verwerken.
+
+Besparing van middelen: Caching kan helpen om de bronnen, zoals de database, externe API's of berekeningen, efficiënter te gebruiken. Door resultaten tijdelijk op te slaan in de cache, kunnen herhaalde verzoeken naar dezelfde gegevens worden vermeden, waardoor de belasting van de bronnen wordt verminderd en de prestaties worden verbeterd.
+
+Betere gebruikerservaring: Snellere responstijden en verbeterde prestaties resulteren in een betere gebruikerservaring. Gebruikers kunnen sneller door de applicatie navigeren, krijgen sneller resultaten te zien en ervaren minder vertragingen, wat bijdraagt aan een positieve interactie met de applicatie.
+
+Ik heb caching toegepast door de volgende code te gebruiken:
+
+```app.use(express.static("assets", { maxAge: 86400000 })); // 1 day in milliseconds```
 
 
 
