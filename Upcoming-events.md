@@ -1,3 +1,4 @@
+
 # Komende concerten ontdekken 
 Om de komende concerten te ontdekken in onze concerten app, kunnen gebruikers naar de Upcoming events pagina navigeren. Bovenaan deze pagina wordt een slider weergegeven met de populairste concerten van de maand. Direct onder de slider bevindt zich een kalender waarmee gebruikers een specifieke datum kunnen selecteren. Op basis van de ingevoerde datum worden de concerten weergegeven die op die dag plaatsvinden. Als er geen concerten beschikbaar zijn voor de geselecteerde dag, wordt dit ook duidelijk aangegeven.
 
@@ -20,85 +21,87 @@ Progressive enhancement is belangrijk omdat het ervoor zorgt dat Website inhoud 
 **1. No script tag** <br>
 Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worden geladen vanwege het ontbreken van JavaScript, heb ik een "noscript" tag gebruikt:
 
-<noscript>
-    <!-- Fallback content for users without JavaScript -->
-    <p>Please enable JavaScript to view the content.</p>
-</noscript>
+    <noscript>
+        <!-- Fallback content for users without JavaScript -->
+        <p>Please enable JavaScript to view the content.</p>
+    </noscript>
 
 
 
 Op deze manier ontvangen gebruikers de volgende melding:
 
-<img width="342" alt="image" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/74224093/ad623314-a2c3-44c8-ba37-e5d9437abd71">
+    <img width="342" alt="image" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/74224093/ad623314-a2c3-44c8-ba37-e5d9437abd71">
 
 
 **2. Defer** <br>
 Met defer stelt je de utvoeringen van Javascript-code uit totdat de HTML pagina is ingeladen. Door het uitstellen van de uitvoering van JavaScript-code met "defer", maak je de website krachtiger tegen fouten en problemen in de JavaScript-code. Als er problemen optreden bij het laden of uitvoeren van de geavanceerdere JavaScript-functionaliteiten, blijft de basisfunctionaliteit nog steeds beschikbaar voor gebruikers.
 
- <script src="https://cdn.jsdelivr.net/npm/flatpickr" defer></script>
-  <script src="js/upcoming-events.js" defer></script>
+     <script src="https://cdn.jsdelivr.net/npm/flatpickr" defer></script>
+      <script src="js/upcoming-events.js" defer></script>
 
 **3. Scroll-snap-type** <br>
 In plaats van het gebruik van JavaScript, kun je met de Scroll-snap-type eigenschap een hero slider maken waarbij je horizontaal kunt scrollen. Dit elimineert de noodzaak van JavaScript voor de functionaliteit van de slider.
 
+HTML/EJS code:
 
-<section id="slider-container" class="scroll-container">
-      <% const currentMonth=new Date().getMonth(); %>
-        <% events.filter(event=> event.date.getMonth() === currentMonth).forEach(event => {%>
-          <section class="hero scroll-item">
-            <section>
-              <h1>Populair in</h1>
-              <h1>
-                <%= new Date().toLocaleString("default", { month: "long" }) %>
-              </h1>
+    <section id="slider-container" class="scroll-container">
+          <% const currentMonth=new Date().getMonth(); %>
+            <% events.filter(event=> event.date.getMonth() === currentMonth).forEach(event => {%>
+              <section class="hero scroll-item">
+                <section>
+                  <h1>Populair in</h1>
+                  <h1>
+                    <%= new Date().toLocaleString("default", { month: "long" }) %>
+                  </h1>
+                </section>
+                <section>
+                  <h2>
+                    <%= event.title %>
+                  </h2>
+                  <h3>
+                    <%= event.city %>
+                  </h3>
+                  <h3>
+                    <%= event.formattedDate %>
+                  </h3>
+                  <h3>
+                    <%= event.location %>
+                  </h3>
+                </section>
+                <section>
+                  <h3>
+                    <%= event.attendees %>
+                  </h3>
+                  <h3>Deelnemers</h3>
+                  <button><a class="hero-cta" href="<%= event.link %>">Meer informatie ></a></button>
+                </section>
+              </section>
+              <% }) %>
             </section>
-            <section>
-              <h2>
-                <%= event.title %>
-              </h2>
-              <h3>
-                <%= event.city %>
-              </h3>
-              <h3>
-                <%= event.formattedDate %>
-              </h3>
-              <h3>
-                <%= event.location %>
-              </h3>
-            </section>
-            <section>
-              <h3>
-                <%= event.attendees %>
-              </h3>
-              <h3>Deelnemers</h3>
-              <button><a class="hero-cta" href="<%= event.link %>">Meer informatie ></a></button>
-            </section>
-          </section>
-          <% }) %>
-        </section>
+CSS code: 
 
+    /* Styling for the scroll container */
+    .scroll-container {
+      display: flex;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      overflow-x: auto;
+      white-space: nowrap;
+      width: 100%;
+      height: auto;
+    }
+    
+    /* Styling for scroll items within the slider container */
+    .scroll-item section:nth-of-type(2) {
+      position: relative;
+      top: 55%;
+    }
+    
+    .scroll-item section:nth-of-type(3) {
+      position: relative;
+      top: 43.5%;
+      left: 50%;
+    }
 
-/* Styling for the scroll container */
-.scroll-container {
-  display: flex;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
-  overflow-x: auto;
-  white-space: nowrap;
-  width: 100%;
-  height: auto;
-}
-
-/* Styling for scroll items within the slider container */
-.scroll-item section:nth-of-type(2) {
-  position: relative;
-  top: 55%;
-}
-
-.scroll-item section:nth-of-type(3) {
-  position: relative;
-  top: 43.5%;
-  left: 50%;
-}
 
 
