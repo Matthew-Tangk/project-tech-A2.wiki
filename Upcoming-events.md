@@ -20,10 +20,10 @@ Progressive enhancement is belangrijk omdat het ervoor zorgt dat Website inhoud 
 **1. No script tag** <br>
 Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worden geladen vanwege het ontbreken van JavaScript, heb ik een "<noscript>"tag gebruikt:
 
-```<noscript>
+<noscript>
     <!-- Fallback content for users without JavaScript -->
     <p>Please enable JavaScript to view the content.</p>
-  </noscript>```
+  </noscript>
 
 Op deze manier ontvangen gebruikers de volgende melding:
 
@@ -33,14 +33,14 @@ Op deze manier ontvangen gebruikers de volgende melding:
 **2. Defer** <br>
 Met defer stelt je de utvoeringen van Javascript-code uit totdat de HTML pagina is ingeladen. Door het uitstellen van de uitvoering van JavaScript-code met "defer", maak je de website krachtiger tegen fouten en problemen in de JavaScript-code. Als er problemen optreden bij het laden of uitvoeren van de geavanceerdere JavaScript-functionaliteiten, blijft de basisfunctionaliteit nog steeds beschikbaar voor gebruikers.
 
-  ```<script src="https://cdn.jsdelivr.net/npm/flatpickr" defer></script>
-  <script src="js/upcoming-events.js" defer></script>```
+ <script src="https://cdn.jsdelivr.net/npm/flatpickr" defer></script>
+  <script src="js/upcoming-events.js" defer></script>
 
 **3. Scroll-snap-type** <br>
 In plaats van het gebruik van JavaScript, kun je met de Scroll-snap-type eigenschap een hero slider maken waarbij je horizontaal kunt scrollen. Dit elimineert de noodzaak van JavaScript voor de functionaliteit van de slider.
 
 
-``` <section id="slider-container" class="scroll-container">
+<section id="slider-container" class="scroll-container">
       <% const currentMonth=new Date().getMonth(); %>
         <% events.filter(event=> event.date.getMonth() === currentMonth).forEach(event => {%>
           <section class="hero scroll-item">
@@ -73,10 +73,10 @@ In plaats van het gebruik van JavaScript, kun je met de Scroll-snap-type eigensc
             </section>
           </section>
           <% }) %>
-        </section>```
+        </section>
 
 
-```/* Styling for the scroll container */
+/* Styling for the scroll container */
 .scroll-container {
   display: flex;
   scroll-snap-type: x mandatory;
@@ -98,7 +98,5 @@ In plaats van het gebruik van JavaScript, kun je met de Scroll-snap-type eigensc
   top: 43.5%;
   left: 50%;
 }
-```
-
 
 
