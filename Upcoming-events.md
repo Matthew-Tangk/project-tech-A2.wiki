@@ -1,3 +1,4 @@
+
 # Komende concerten ontdekken 
 Om de komende concerten te ontdekken in onze concerten app, kunnen gebruikers naar de Upcoming events pagina navigeren. Bovenaan deze pagina wordt een slider weergegeven met de populairste concerten van de maand. Direct onder de slider bevindt zich een kalender waarmee gebruikers een specifieke datum kunnen selecteren. Op basis van de ingevoerde datum worden de concerten weergegeven die op die dag plaatsvinden. Als er geen concerten beschikbaar zijn voor de geselecteerde dag, wordt dit ook duidelijk aangegeven.
 
@@ -29,7 +30,7 @@ Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worde
 
 Op deze manier ontvangen gebruikers de volgende melding:
 
-    <img width="342" alt="image" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/74224093/ad623314-a2c3-44c8-ba37-e5d9437abd71">
+<img width="342" alt="image" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/74224093/ad623314-a2c3-44c8-ba37-e5d9437abd71">
 
 
 **2. Defer** <br>
@@ -101,6 +102,100 @@ CSS code:
       top: 43.5%;
       left: 50%;
     }
+
+Voorbeeld van een slider item: 
+<img width="370" alt="image" src="https://github.com/Matthew-Tangk/project-tech-A2/assets/74224093/2c5dcd56-4761-405d-a181-77a74f528e47">
+
+
+## Back-end
+Als back-end maken wij gebruik van Node.js met express en Mongodb als database. 
+
+Met de volgende code in Express haal ik de ingevoerde data van de collectie "events" op en geef ik deze de juiste datum formaat. Dit doe ik om deze te renderen in my hero slider.
+
+    app.get("/upcoming-events", async (req, res) => {
+    
+    try {
+    
+    const  db  =  client.db(dbNameEvents);
+    
+    const  collection  =  db.collection(collectionEvents);
+    
+    const  eventData  =  await  collection.find({}).toArray();
+    
+      
+    
+    const  formattedEvents  =  eventData.map((event) => {
+    
+    const  options  = {
+    
+    weekday:  "short",
+    
+    day:  "numeric",
+    
+    month:  "long",
+    
+    year:  "numeric",
+    
+    };
+    
+    const  formattedDate  =  event.date.toLocaleDateString("nl-NL", options);
+    
+      
+    
+    return { ...event, formattedDate };
+    
+    });
+    
+    console.log("Pulled data from MongoDB:", formattedEvents);
+    
+    res.render("upcoming-events.ejs", {
+    
+    events:  formattedEvents,
+    
+    title:  "Upcoming events",
+    
+    });
+    
+    } catch (error) {
+    
+    console.error("An error occurred while fetching the data:", error);
+    
+    res.render("error.ejs");
+    
+    }
+    
+    });
+
+In de volgende code zoekt de server naar een datum in de Database die is geselecteerd in Front-end. 
+
+    app.get("/upcoming-events/:date", async (req, res) => {
+    
+    try {
+    
+    const  selectedDate  =  new  Date(req.params.date);
+    
+    const  db  =  client.db(dbNameEvents);
+    
+    const  collection  =  db.collection(collectionEvents);
+    
+    const  eventData  =  await  collection.find({ date:  selectedDate }).toArray();
+    
+    res.json(eventData);
+    
+    } catch (error) {
+    
+    console.error("An error occurred while fetching the data:", error);
+    
+    res.status(500).json({ error:  "Internal Server Error" });
+    
+    }
+    
+    });
+
+
+
+
+
 
 
 
