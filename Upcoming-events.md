@@ -207,9 +207,9 @@ Caching is belangrijk om de prestaties, schaalbaarheid en gebruikerservaring van
 **Betere gebruikerservaring:** Snellere responstijden en verbeterde prestaties resulteren in een betere gebruikerservaring. Gebruikers kunnen sneller door de applicatie navigeren, krijgen sneller resultaten te zien en ervaren minder vertragingen, wat bijdraagt aan een positieve interactie met de applicatie.
 
 Ik heb caching toegepast door de volgende code te gebruiken:
-
-```app.use(express.static("assets", { maxAge: 86400000 })); // 1 day in milliseconds```
-
+```
+app.use(express.static("assets", { maxAge: 86400000 })); // 1 day in milliseconds
+```
 
 
 
