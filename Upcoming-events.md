@@ -18,12 +18,12 @@ Met de CSS-eigenschap scroll-snap-type kun je een vloeiende scrollervaring voor 
 Progressive enhancement is belangrijk omdat het ervoor zorgt dat Website inhoud toegankelijk en bruikbaar is voor alle gebruikers, ongeacht de mogelijkheden van hun apparaten of browsers. Het houdt in dat de basisfunctionaliteit van een website of webapplicatie eerst wordt ontwikkeld, zodat het voor alle gebruikers toegankelijk is. Vervolgens worden er stapsgewijs verbeteringen en extra functionaliteiten toegevoegd voor gebruikers met geavanceerdere browsers of apparaten.
 
 **1. No script tag** <br>
-Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worden geladen vanwege het ontbreken van JavaScript, heb ik een _<noscript> _ tag gebruikt:
+Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worden geladen vanwege het ontbreken van JavaScript, heb ik een "<noscript>"tag gebruikt:
 
-``` <noscript>
+```` <noscript>
     <!-- Fallback content for users without JavaScript -->
     <p>Please enable JavaScript to view the content.</p>
-  </noscript>```
+  </noscript>````
 
 Op deze manier ontvangen gebruikers de volgende melding:
 
