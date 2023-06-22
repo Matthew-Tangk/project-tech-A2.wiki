@@ -141,13 +141,9 @@ Ik heb ervoor gekozen om vier handlers te schrijven voor vier verschillende rout
           </div>
         </a>
       </div>
-
        /// insert other tickets ////
       -Content weggelaten om wiki ruimte te besparen-
-     
       <h2>August</h2>
-      
-     
     <%-include('partials/footer.ejs')%>
   <script src="../js/my-events.js"></script>
   <noscript>
