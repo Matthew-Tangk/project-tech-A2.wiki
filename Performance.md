@@ -28,7 +28,7 @@ Definieert de taken en zelf de volgorde of momenten bepalen wanneer de taken uit
 ### Caching
 Door veelgebruikte gegevens of berekeningen in de cache op te slaan, kunnen ze direct worden opgehaald zonder dat er een verzoek naar de oorspronkelijke bron hoeft te worden gestuurd. Dit vermindert de verwerkingstijd en de belasting van de server, waardoor de responstijden worden verkort en de algehele prestaties van de applicatie worden verbeterd. Caching zorgt er ook voor dat gebruikers sneller resultaten ontvangen, waardoor de gebruikerservaring positief wordt beïnvloed.
 
-Caching is geconfigureerd op de server door de volgende regel code toe te voegen
+Caching is geconfigureerd op de server door de volgende regel code toe te voegen:
 
 ```
 app.use(express.static("assets", { maxAge: 86400000 })); // 1 day in milliseconds
