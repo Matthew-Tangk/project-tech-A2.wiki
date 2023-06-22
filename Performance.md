@@ -30,8 +30,9 @@ Door veelgebruikte gegevens of berekeningen in de cache op te slaan, kunnen ze d
 
 Caching is geconfigureerd op de server door de volgende regel code toe te voegen
 
-```app.use(express.static("assets", { maxAge: 86400000 })); // 1 day in milliseconds```
-
+```
+app.use(express.static("assets", { maxAge: 86400000 })); // 1 day in milliseconds
+```
 
 <br>
 
