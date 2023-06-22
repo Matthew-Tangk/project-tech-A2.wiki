@@ -20,10 +20,11 @@ Progressive enhancement is belangrijk omdat het ervoor zorgt dat Website inhoud 
 **1. No script tag** <br>
 Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worden geladen vanwege het ontbreken van JavaScript, heb ik een "noscript" tag gebruikt:
 
-<noscript>
+```<noscript>
     <!-- Fallback content for users without JavaScript -->
     <p>Please enable JavaScript to view the content.</p>
-</noscript>
+</noscript>```
+
 
 
 Op deze manier ontvangen gebruikers de volgende melding:
