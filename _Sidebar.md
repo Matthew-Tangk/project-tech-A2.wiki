@@ -16,7 +16,7 @@
 * [Registration Jeannet](./registration)
 * [Add Artist Julia](./addartist)
 * [Invites Julia](./invites)
-* [Upcoming events Rachid](./upcomingevents)
+* [Upcoming events Rachid](./Upcoming-events)
 * [My events Matthew](./myevents)
 
 
