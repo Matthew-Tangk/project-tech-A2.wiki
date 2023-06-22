@@ -7,11 +7,11 @@ Om de komende concerten te ontdekken in onze concerten app, kunnen gebruikers na
 ## Front-end
 Voor front-end heb ik 2 belangrijke tools gebruikt:
 
-**Flatpickr.js**
+**Flatpickr.js** <br>
 Helaas kon ik mijn oorspronkelijke Calendar picker die ik voor A1 had gemaakt niet gebruiken voor dit project. Dit kwam doordat ik nu specifiek EJS moest gebruiken en React niet goed samenwerkt met EJS. Om de redenen heb ik gebruik gemaakt van Flatpickr.js. Een datepicker library, die gemakkelijk te integreren is en geen ondersteuning nodig heeft van een andere framework. 
 ### Progressive enhancement
 
-**Scroll-snap-type **
+**Scroll-snap-type** <br>
 Met de CSS-eigenschap scroll-snap-type kun je een vloeiende scrollervaring voor de gebruiker creëren. Ik heb gebruik gemaakt van scroll-snap-type om een carousel te maken, waarmee gebruikers eenvoudig horizontaal door de Hero sectie kunnen navigeren. Dit resulteert niet alleen in een gebruiksvriendelijke ervaring voor de gebruiker, maar het vereist ook geen JavaScript van de gebruiker.
 
 ### Progressive enhancement
