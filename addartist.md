@@ -62,9 +62,8 @@ exports.addArtists = async (req, res) => {
   } catch (err) {
     console.error("Something went wrong with sending data to the server", err);
   }
-};
-```
-
+};```
+<br> 
 ```ejs
 <!-- HTML met EJS template -->
 <form action="/profile/add-artists" method="post">
