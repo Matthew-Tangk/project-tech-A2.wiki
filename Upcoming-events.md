@@ -23,7 +23,8 @@ Om gebruikers bewust te maken dat dynamische gegevens van de back-end niet worde
 <noscript>
     <!-- Fallback content for users without JavaScript -->
     <p>Please enable JavaScript to view the content.</p>
-  </noscript>
+</noscript>
+
 
 Op deze manier ontvangen gebruikers de volgende melding:
 
